@@ -141,7 +141,7 @@ const Signup = () => {
       <Card className="w-full max-w-lg shadow-medium border-border/40 backdrop-blur-md bg-card/90 transition-all duration-500 hover:shadow-brand relative z-10">
         <CardHeader className="text-center space-y-4">
           <div className="flex justify-center py-4">
-            <img src={affixLogo} alt="Affix Logo" className="h-16 w-auto object-contain animate-float" />
+            <img src={affixLogo} alt="Affix Logo" className="h-32 w-auto object-contain animate-float" />
           </div>
           <div className="space-y-2">
             <CardTitle className="text-2xl md:text-3xl font-extrabold tracking-tight bg-gradient-to-r from-foreground via-foreground/90 to-muted-foreground bg-clip-text">

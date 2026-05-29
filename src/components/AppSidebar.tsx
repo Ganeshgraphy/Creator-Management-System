@@ -44,7 +44,7 @@ export function AppSidebar() {
         <div className={`flex items-center ${collapsed ? "justify-center" : "justify-start pl-2"}`}>
           {!collapsed && (
             <div className="flex items-center gap-3 py-2">
-              <img src={affixLogo} alt="Affix logo" className="h-10 lg:h-12 w-auto object-contain" />
+              <img src={affixLogo} alt="Affix logo" className="h-20 lg:h-24 w-auto object-contain" />
             </div>
           )}
         </div>

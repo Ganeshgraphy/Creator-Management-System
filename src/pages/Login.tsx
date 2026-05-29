@@ -51,7 +51,7 @@ const Login = () => {
       <Card className="w-full max-w-md border-slate-200 dark:border-slate-800 shadow-xl rounded-2xl bg-white dark:bg-slate-900">
         <CardHeader className="text-center space-y-4">
           <div className="flex justify-center py-4">
-            <img src={affixLogo} alt="Affix Logo" className="h-16 w-auto object-contain" />
+            <img src={affixLogo} alt="Affix Logo" className="h-32 w-auto object-contain" />
           </div>
           <div className="space-y-2">
             <CardTitle className="text-xl font-bold text-slate-900 dark:text-white">Welcome back</CardTitle>
