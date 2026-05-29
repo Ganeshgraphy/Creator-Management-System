@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 222 47% 11%; /* #0F172A */
+
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 222 47% 11%; /* #0F172A */
+
+    --popover: 0 0% 100%; /* #FFFFFF */
+    --popover-foreground: 222 47% 11%; /* #0F172A */
+
+    /* #3275F1 Vibrant Blue Color System */
+    --primary: 221 83% 53%; /* #3275F1 */
+    --primary-foreground: 0 0% 100%; /* #FFFFFF */
+    --primary-glow: 224 64% 33%; /* #1E3A8A for Hover */
+
+    --secondary: 222 20% 95%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 222 20% 96%;
+    --muted-foreground: 222 20% 45%;
+
+    --accent: 221 83% 53%; /* #3275F1 */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 221 83% 53%; /* #3275F1 */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 20% 90%;
+    --input: 222 20% 90%;
+    --ring: 221 83% 53%;
+
+    --radius: 1rem;
+
+    /* Gradients strictly using #3275F1 and hover variants */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-soft: linear-gradient(135deg, hsl(222 20% 96%), hsl(222 20% 98%));
+    
+    --gradient-cyan-magenta: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)) 100%);
+    --gradient-vibrant: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)) 100%);
+    --gradient-soft-pastel: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)) 100%);
+    --gradient-instagram: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary)) 100%);
+    
+    --shadow-soft: 0 4px 20px -4px hsl(222 47% 11% / 0.06);
+    --shadow-medium: 0 8px 30px -8px hsl(222 47% 11% / 0.1);
+    --shadow-brand: 0 8px 30px -8px hsl(var(--primary) / 0.15);
+
+    --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 20% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 222 20% 90%;
+    --sidebar-ring: 221 83% 53%;
+  }
+
+  /* Make dark mode identical to light mode to strictly adhere to the white-blue-slate palette */
+  .dark {
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 222 47% 11%; /* #0F172A */
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 221 83% 53%; /* #3275F1 */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 224 64% 33%; /* #1E3A8A */
+
+    --secondary: 222 20% 95%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 222 20% 96%;
+    --muted-foreground: 222 20% 45%;
+
+    --accent: 221 83% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 221 83% 53%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 20% 90%;
+    --input: 222 20% 90%;
+    --ring: 221 83% 53%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 20% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 222 20% 90%;
+    --sidebar-ring: 221 83% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6, p, span, div, button, a, input, select, textarea {
+    @apply text-foreground;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
